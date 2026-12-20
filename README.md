@@ -25,5 +25,9 @@ Find the selector by right-clicking the price in your browser and choosing Inspe
 - **Windows:** Task Scheduler
 - **Mac/Linux:** `crontab -e` and add `0 9 * * * python3 /path/to/price_tracker.py`
 
+## Authors
+
+- [Subham Nayak](https://github.com/Subham73-cmd)
+
 ## Note
 Some sites block scrapers or load prices with JavaScript. Check a site's terms before scraping it.
